@@ -19,7 +19,7 @@ PREFS class requires a dictionary with the prefs.
 Prefs = {"player1Name": "", "player2Name": "", "theme": "light"}
 UserPrefs = PREFS.PREFS(prefs = Prefs)
 ```
-In this simple example you have created your prefs, if you delete the file it will create with `Prefs` dictionary, that means that the prefs will be empty always you delete the file.
+In this simple example you have created your prefs, if you delete the file it will create with `Prefs` dictionary, that means that the prefs will be reseted always you delete the file.
 
 ### Reading prefs:
 If you want to print `UserPrefs` or get some pref value, you should use `ReadPrefs()` function, that returns a dictionary:
