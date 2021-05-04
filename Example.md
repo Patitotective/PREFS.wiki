@@ -38,7 +38,7 @@ print(UserPrefs.ReadPrefs()["theme"])
 ```
 
 ### Writing prefs:
-Also you can set prefs values, for do that you have to use `WritePrefs()`. This function needs two arguments: the pref name and the value:
+Also you can set prefs values, to do that you have to use `WritePrefs()`. This function needs two arguments: the pref name and the value:
 ```
 print(UserPrefs.ReadPrefs())
 
