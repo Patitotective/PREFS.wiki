@@ -1,7 +1,7 @@
 # PREFS DOCUMENTATION
 
 ## Why?
-_PREFS's purpose is to facilitate the process of store information, user information (that won't will lost when program ends)._
+_PREFS's purpose is to facilitate the process of store information, user information (that won't get lost when you close the program)._
 
 ## Installation:
 On windows:
