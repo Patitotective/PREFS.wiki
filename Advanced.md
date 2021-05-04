@@ -14,11 +14,11 @@ PREFS.PREFS(prefs, filename = "prefs", separator = "=", ender = "\n", interpret 
 
 # More functions
 If you want to make a reset button for your prefs or you want to delete all information stored `ReWritePrefs()` is for you.
-This function requires a prefs to rewrite, as default prefs are the preferences when initializing: 
+This function requires a prefs to rewrite, as default, prefs are the preferences when initializing: 
 ```
 import PREFS
 
-Prefs = {"player1Name": "", "player2Name": "", "theme": "light"}
+Prefs = {"player1Name": "", "player2Name": "", "theme": "light"} #Initial preferences
 UserPrefs = PREFS.PREFS(prefs = Prefs)
 
 UserPrefs.WritePrefs("player1Name", "Patitotective")
@@ -29,6 +29,9 @@ print(UserPrefs.ReadPrefs())
 UserPrefs.ReWrite()
 
 print(UserPrefs.ReadPrefs())
+
+>> {'player1Name': 'Patitotective', 'player2Name': '', 'theme': 'dark'}
+>> {'player1Name': '', 'player2Name': '', 'theme': 'light'}
 ```
 
 # Tip for huge data process
