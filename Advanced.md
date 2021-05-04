@@ -6,15 +6,15 @@ PREFS.PREFS(prefs, filename = "prefs", separator = "=", ender = "\n", interpret 
 
 `filename`: optional, "prefs" as default, the name of the prefs file.
 
-`separator`: optional, "=" as default, the character between the key and the value, don't change it for a character that is in the key.
+`separator`: optional, "=" as default, the character between the key and the value, don't change it for a character that is in the key name.
 
 `ender`: optional, line break as default, the character at the end of the value to separate different prefs.
 
 `interprete`: optional, false as default, tells the program if you want to interpret the value as python.
 
 # More functions
-If you want to make a reset button for your prefs or you want to delete all information stored `ReWritePrefs()` is for you:
-This function requires a prefs to rewrite, as default prefs are the class prefs (the prefs that you have set first) but also you can rewrite prefs for other prefs: 
+If you want to make a reset button for your prefs or you want to delete all information stored `ReWritePrefs()` is for you.
+This function requires a prefs to rewrite, as default prefs are the preferences when initializing: 
 ```
 import PREFS
 
