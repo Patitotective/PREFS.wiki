@@ -3,6 +3,13 @@
 ## Why?
 _PREFS's purpose is to facilitate the process of store information, user information (that won't will lost when program ends)._
 
+## Installation:
+On windows:
+```pip install PREFS```
+
+On Mac and Linux:
+```pip3 install PREFS```
+
 ## Store Prefs
 The main feature is store prefs, read them and also write.
 It creates a .txt file where, like dictionary structure, your prefs will be stored, like this:
