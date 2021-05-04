@@ -11,3 +11,11 @@ PREFS.PREFS(prefs, filename = "prefs", separator = "=", ender = "\n", interpret 
 `ender`: optional, line break as default, the character at the end of the value to separate different p
 
 `interprete`: optional, false as default, tells the program if you want to interpret the value as python.
+
+# Tip for huge data process
+Sometimes you have to process big data and you don't want to process it every time your runs the program, the solution is this:
+```
+Prefs = lambda: ProcessData()
+UserPrefs = PREFS.PREFS(prefs = Prefs)
+```
+You only have to put lambda in your function.
