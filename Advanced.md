@@ -25,19 +25,18 @@ UserPrefs.WritePrefs("player1Name", "Patitotective")
 UserPrefs.WritePrefs("theme", "dark")
 
 print(UserPrefs.ReadPrefs())
+>> {'player1Name': 'Patitotective', 'player2Name': '', 'theme': 'dark'}
 
 UserPrefs.ReWrite()
 
 print(UserPrefs.ReadPrefs())
-
->> {'player1Name': 'Patitotective', 'player2Name': '', 'theme': 'dark'}
 >> {'player1Name': '', 'player2Name': '', 'theme': 'light'}
 ```
 
 # Tip for huge data process
 Sometimes you have to process big data and you don't want to process it every time your runs the program, the solution is this:
 ```
-Prefs = lambda: ProcessData()
+Prefs = lambda: ProcessData() #Your function that returns dictionary with preferences
 UserPrefs = PREFS.PREFS(prefs = Prefs)
 ```
 You only have to put lambda in your function.
