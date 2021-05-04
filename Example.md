@@ -14,7 +14,7 @@ import PREFS
 ```
 
 ### Initializing class:
-PREFS class requires a dictionary with the prefs.
+PREFS class requires a dictionary with the prefs to store.
 ```
 Prefs = {"player1Name": "", "player2Name": "", "theme": "light"}
 UserPrefs = PREFS.PREFS(prefs = Prefs)
