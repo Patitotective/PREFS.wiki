@@ -12,6 +12,25 @@ PREFS.PREFS(prefs, filename = "prefs", separator = "=", ender = "\n", interpret 
 
 `interprete`: optional, false as default, tells the program if you want to interpret the value as python.
 
+# More functions
+If you want to make a reset button for your prefs or you want to delete all information stored `ReWritePrefs()` is for you:
+This function requires a prefs to rewrite, as default prefs are the class prefs (the prefs that you have set first) but also you can rewrite prefs for other prefs: 
+```
+import PREFS
+
+Prefs = {"player1Name": "", "player2Name": "", "theme": "light"}
+UserPrefs = PREFS.PREFS(prefs = Prefs)
+
+UserPrefs.WritePrefs("player1Name", "Patitotective")
+UserPrefs.WritePrefs("theme", "dark")
+
+print(UserPrefs.ReadPrefs())
+
+UserPrefs.ReWrite()
+
+print(UserPrefs.ReadPrefs())
+```
+
 # Tip for huge data process
 Sometimes you have to process big data and you don't want to process it every time your runs the program, the solution is this:
 ```
