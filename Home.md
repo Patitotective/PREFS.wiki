@@ -21,14 +21,14 @@ age="21"
 ```
 
 ## Get started
-Each prefs file is an instace of PREFS class, so first you have to create an instance of the class PREFS:
+Each prefs file is an instace of PREFS class, first you have to create an instance of the class PREFS:
 ```
 UserPrefs = PREFS.PREFS(prefs = {"age": 21, "username": "Patitotective"})
 ```
 from this you could call the two methods:
 
-```ReadPrefs()```: It will return a dictionarie with your prefs (key and value).
+```ReadPrefs()```: It will return a dictionary with your prefs (key and value).
 
-```WritePrefs()```: It requires two arguments, first the name of the pref that you want to change (if pref exists) or create it doesn't (like a dictionarie).
+```WritePrefs()```: It requires two arguments, first the name of the pref that you want to change (if pref exists) or create it if it doesn't.
 
 For more information see [Example](https://github.com/Patitotective/PREFS/wiki/Example)
