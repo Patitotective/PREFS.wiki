@@ -31,4 +31,4 @@ from this you could call the two methods:
 
 ```WritePrefs()```: It requires two arguments, first the name of the pref that you want to change (if pref exists) or create it doesn't (like a dictionarie).
 
-For more information see [Example]("https://github.com/Patitotective/PREFS/wiki/Example")
+For more information see [Example](https://github.com/Patitotective/PREFS/wiki/Example)
