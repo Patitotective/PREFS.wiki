@@ -36,7 +36,7 @@ print(UserPrefs.ReadPrefs())
 # Tip for huge data process
 Sometimes you have to process big data and you don't want to process it every time your runs the program, the solution is this:
 ```
-Prefs = lambda: ProcessData() #Function that returns data to be stored in file.
+Prefs = lambda: ProcessData() #ProcessData() is the function that returns data to be stored in file.
 UserPrefs = PREFS.PREFS(prefs = Prefs)
 ```
 You only have to put lambda in your function.
