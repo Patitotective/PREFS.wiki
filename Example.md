@@ -16,5 +16,8 @@ import PREFS
 ### Initializing class:
 ```
 Prefs = {"player1Name": "", "player2Name": "", "theme": "light"}
-PREFS = PREFS.PREFS
+PREFS = PREFS.PREFS(prefs = prefs)
 ```
+In this simple example you have created your prefs, if you delete the file it will create with `Prefs` dictionary, that means that the prefs will be empty.
+
+### Writing prefs:
