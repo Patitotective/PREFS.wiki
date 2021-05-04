@@ -53,7 +53,9 @@ print(UserPrefs.ReadPrefs())
 If pref doesn't exist it will be created:
 ```
 print(UserPrefs.ReadPrefs())
+
 UserPrefs.WritePrefs("player3Name", "Remonks")
+
 print(UserPrefs.ReadPrefs())
 
 >>  {'player1Name': 'Patitotective', 'player2Name': '', 'theme': 'light'}
