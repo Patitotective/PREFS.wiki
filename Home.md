@@ -21,7 +21,7 @@ age="21"
 ```
 
 ## Get started
-First you have to create an instance of the class PREFS:
+Each prefs file is an instace of PREFS class, so first you have to create an instance of the class PREFS:
 ```
 UserPrefs = PREFS.PREFS(prefs = {"age": 21, "username": "Patitotective"})
 ```
