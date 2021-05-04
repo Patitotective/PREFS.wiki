@@ -62,4 +62,4 @@ print(UserPrefs.ReadPrefs())
 >>  {'player1Name': 'Patitotective', 'player2Name': '', 'theme': 'light', 'player3Name': 'Remonks'}
 ```
 
-For advanced information and to process huge data see [Advanced]https://github.com/Patitotective/PREFS/wiki/Advanced
+For advanced information and to process huge data see [Advanced](https://github.com/Patitotective/PREFS/wiki/Advanced)
