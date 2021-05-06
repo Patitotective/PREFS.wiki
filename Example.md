@@ -41,24 +41,22 @@ print(UserPrefs.ReadPrefs()["theme"])
 Also you can set prefs values, to do that you have to use `WritePrefs()`. This function needs two arguments: the pref name and the value:
 ```
 print(UserPrefs.ReadPrefs())
+>>  {'player1Name': '', 'player2Name': '', 'theme': 'light'}
 
 UserPrefs.WritePrefs("player1Name", "Patitotective")
 
 print(UserPrefs.ReadPrefs())
-
->>  {'player1Name': '', 'player2Name': '', 'theme': 'light'}
 >>  {'player1Name': 'Patitotective', 'player2Name': '', 'theme': 'light'}
 
 ```
 If pref doesn't exist it will be created:
 ```
 print(UserPrefs.ReadPrefs())
+>>  {'player1Name': 'Patitotective', 'player2Name': '', 'theme': 'light'}
 
 UserPrefs.WritePrefs("player3Name", "Remonks")
 
 print(UserPrefs.ReadPrefs())
-
->>  {'player1Name': 'Patitotective', 'player2Name': '', 'theme': 'light'}
 >>  {'player1Name': 'Patitotective', 'player2Name': '', 'theme': 'light', 'player3Name': 'Remonks'}
 ```
 
