@@ -1,6 +1,6 @@
 ## PREFS class paremeters
 ```
-PREFS.PREFS(prefs, filename = "prefs", separator = "=", ender = "\n", interpret = False)
+PREFS.PREFS(prefs, filename = "prefs", separator = "=", ender = "\n", interpret = False, dictionary = False)
 ```
 `prefs`: obligatory, a dictionary with the prefs that you want to store.
 
