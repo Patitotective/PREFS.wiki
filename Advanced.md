@@ -12,7 +12,7 @@ PREFS.PREFS(prefs, filename = "prefs", separator = "=", ender = "\n", interpret 
 
 `interprete`: optional, false as default, tells the program if you want to interpret the value as python syntaxis (maybe if you store a dictionary that you want to interprete).
 
-`dictionary`: optional, false as default, what it does is save the prefs as a dictionary avoid any error at reading.
+`dictionary`: optional, false as default, what it does is save the prefs as a dictionary avoiding any error at `ReadingPrefs()`.
 
 # More functions
 If you want to make a reset button for your prefs or you want to delete all information stored `ReWritePrefs()` is for you.
