@@ -16,7 +16,7 @@ PREFS.PREFS(prefs, filename = "prefs", separator = "=", ender = "\n", interpret 
 
 # More functions
 If you want to make a reset button for your prefs or you want to delete all information stored `ReWritePrefs()` is for you.
-This function requires a prefs to rewrite, as default, prefs are the preferences when initializing: 
+Optional you could pass a dictionary (prefs) with which you want to replace the previous, or don't pass any parameter and reset the prefs (with the prefs when initializing). 
 ```
 import PREFS
 
