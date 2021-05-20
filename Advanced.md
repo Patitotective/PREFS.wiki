@@ -10,7 +10,7 @@ PREFS.PREFS(prefs, filename = "prefs", separator = "=", ender = "\n", interpret 
 
 `ender`: optional, line break as default, the character at the end of the value to separate different prefs.
 
-`interprete`: optional, false as default, tells the program if you want to interpret the value as python.
+`interprete`: optional, false as default, tells the program if you want to interpret the value as python syntaxis (maybe if you store a dictionary that you want to interprete).
 
 `dictionary`: optional, false as default, what it does is save the prefs as a dictionary avoid any error at reading.
 
