@@ -1,5 +1,5 @@
 # Create PREFS
-Imagine that you're creating a tic tac toe, players don't want to type their names every time they play, so you need prefs, also if your game has themes, you'd like to save user's favorite theme, hence i created PREFS.
+Imagine that you're creating a tic tac toe game, players don't want to type their names every time they play, so you need prefs, also if your game has themes, you'd like to save user's favorite theme, hence i created PREFS.
 
 ### Install and import
 On windows:
