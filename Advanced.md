@@ -21,24 +21,28 @@ Optional you could pass a dictionary (prefs) with which you want to replace the 
 import PREFS
 
 Prefs = {"player1Name": "", "player2Name": "", "theme": "light"} #Initial preferences
-UserPrefs = PREFS.PREFS(prefs = Prefs)
+UserPrefs = PREFS.PREFS(prefs = Prefs) #Initializing PREFS class
 
-UserPrefs.WritePrefs("player1Name", "Patitotective")
-UserPrefs.WritePrefs("theme", "dark")
+UserPrefs.WritePrefs("player1Name", "Patitotective") #Changing player1Name to "Patitotective"
+UserPrefs.WritePrefs("theme", "dark") #Changing "light" theme to "dark"
 
-print(UserPrefs.ReadPrefs())
+print(UserPrefs.ReadPrefs()) #Printing prefs
 >> {'player1Name': 'Patitotective', 'player2Name': '', 'theme': 'dark'}
 
-UserPrefs.ReWrite()
+UserPrefs.ReWrite() #Reseting prefs with initial prefs
 
-print(UserPrefs.ReadPrefs())
+print(UserPrefs.ReadPrefs()) #Printing prefs after reseting
 >> {'player1Name': '', 'player2Name': '', 'theme': 'light'}
 ```
 
 # Tip for huge data process
 Sometimes you have to process big data and you don't want to process it every time your runs the program, the solution is this:
 ```
+import PREFS
+def ProccesData():
+    #Your code that returns the data that you want to store
+
 Prefs = lambda: ProcessData() #ProcessData() is the function that returns data to be stored in file.
 UserPrefs = PREFS.PREFS(prefs = Prefs)
 ```
-You only have to put lambda in your function.
+You only have to put lambda in your function, and this function only will called when the file be deleted or you reset it.
