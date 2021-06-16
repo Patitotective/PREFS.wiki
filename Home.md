@@ -29,6 +29,6 @@ from this you could call the two methods:
 
 ```ReadPrefs()```: It will return a dictionary with your prefs (key and value).
 
-```WritePrefs()```: It requires two arguments, first the name of the pref that you want to change (if pref exists) or create it if it doesn't.
+```WritePrefs()```: It requires two arguments, first the name of the pref that you want to change (if pref exists) or create it if it doesn't, and second the value that will replace the old value.
 
 For more information see [Example](https://github.com/Patitotective/PREFS/wiki/Example)
