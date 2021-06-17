@@ -11,8 +11,7 @@ On Mac and Linux:
 ```pip3 install PREFS```
 
 ## Store Prefs
-The main feature is to store preferences, read and write them.
-It creates a .txt file where in a dictionary like structure, your prefs will be stored, i.e.:
+PREFS writes dictionaries as human readable files and converts it into dictionaries at read time. Creates a .txt file in dictionary structure, your will see something like this:
 ```
 firstEntry="02/05/2021"
 theme="Dark"
