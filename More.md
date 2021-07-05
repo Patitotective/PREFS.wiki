@@ -1,5 +1,6 @@
-### If you see any error or you have suggestions please contact me for mail or discord.
-***
-`cristobalriaga@gmail.com`
+### If you see any error or you have any suggestions please contact me via email or discord.
 
-`Patitotective#0127`
+---
+
+Discord: **patitotective#0127**
+Email: **cristobalriaga@gmail.com**

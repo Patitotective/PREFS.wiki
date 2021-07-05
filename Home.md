@@ -1,33 +1,39 @@
 # PREFS DOCUMENTATION
 
 ## Why?
-_PREFS's purpose is to facilitate the process of store information, user information (that won't get lost when you close the program)._
+
+**PREFS's purpose is to facilitate the process of store and manage user preferences, simple but useful library.**
 
 ## Installation:
+
 On windows:
-```pip install PREFS```
+`pip install PREFS`
 
-On Mac and Linux:
-```pip3 install PREFS```
+On MacOS and Linux:
+`pip3 install PREFS`
 
-## Store Prefs
-PREFS writes dictionaries as human readable files and converts it into dictionaries at read time. Creates a .txt file in dictionary structure, your will see something like this:
+### Syntax:
+
+PREFS library has inside a class also called PREFS, you have to create an instance of this class to call all functions. Each new instance is a new prefs file:
+This class has one required parameter, which is a dictionary with the default preferences, default means the preferences that all users will have at first time.
+
+```Python
+UserPrefs = PREFS.PREFS(prefs = {"theme": "light", "lang": "en"})
 ```
-firstEntry="02/05/2021"
-theme="Dark"
-username="Patitotective"
-age="21"
-```
 
-## Get started
-First you have to create an instance of the class PREFS (each class is a new file):
-```
-UserPrefs = PREFS.PREFS(prefs = {"age": 21, "username": "Patitotective"})
-```
-from this you can call two main methods:
+The main methods are:
 
-```ReadPrefs()```:  Returns a dictionary with your prefs.
+-   `ReadPrefs()`: Returns a dictionary with your prefs.
 
-```WritePrefs()```: Requires two arguments, first the name of the pref that you want to change (if pref exists) or create it if it doesn't, and second the value that will replace the old value.
+-   `WritePrefs()`: Requires two arguments, first the name of the pref that you want to change (if pref exists) or create if it doesn't, and second argument is the value that you want to asign to the pref.
 
-For more information see [Example](https://github.com/Patitotective/PREFS/wiki/Example)
+-   `ConvertToJson()`: Converts the prefs file to a json one (with the same filename)
+
+Methods outside PREFS class:
+
+-   `ReadJsonFile()`: Requires the filename to read the json file.
+-   `GetStats()`: Returns and prints the PREFS library stats using pypistats (https://pypi.org/project/pypistats/).
+
+---
+
+Click [Example](https://github.com/Patitotective/PREFS/wiki/Example) to see an example.

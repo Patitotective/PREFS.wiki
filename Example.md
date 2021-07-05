@@ -1,63 +1,98 @@
-# Create PREFS
-Imagine that you're creating a tic tac toe game, players don't want to type their names every time they play, so you need prefs, also if your game has themes, you'd like to save user's favorite theme, hence i created PREFS.
+# Why use PREFS?
+
+Imagine that you're creating a simple app that browse an audio file and convert it into the format you want. You would like to save the users preferences to make it more comfortable and do not have to ask it all the time.
 
 ### Install and import
+
 On windows:
-```pip install PREFS```
+`pip install PREFS`
 
-On Mac and Linux:
-```pip3 install PREFS```
+On MacOS and Linux:
+`pip3 install PREFS`
 
-Once you've installed then import:
-```
+Once you've installed it, you need to import it:
+
+```Python
 import PREFS
 ```
 
-### Initializing class:
-PREFS class requires a dictionary with the prefs to store.
+### Creating PREFS file:
+
+To create a PREFS file you need to create an instance of the PREFS class (inside the PREFS library).
+
+```Python
+prefs = {"lang": "en", "theme": "light", "lastPath": ""}
+UserPrefs = PREFS.PREFS(prefs)
 ```
-Prefs = {"player1Name": "", "player2Name": "", "theme": "light"}
-UserPrefs = PREFS.PREFS(prefs = Prefs)
-```
-In this simple example you have created your prefs, if you delete the file it will create with `Prefs` dictionary, that means that the prefs will be reseted always you delete the file.
+
+PREFS class requires a dictionary with the default preferences, in this case we will have `language`, `theme`, and `lastPath` to store the last browsed path.
 
 ### Reading prefs:
-If you want to print `UserPrefs` or get some pref value, you should use `ReadPrefs()` function, that returns a dictionary:
 
-**Print all prefs:**
-```
+When you are making your game or application you will need to get the user preferences.  
+There are two ways:
+
+-   Using `ReadPrefs()` that will return a dictionary reading the PREFS file.
+-   Calling the `file` attribute from the UserPrefs instance, which will have the same result as using `ReadPrefs()`
+
+Printing the prefs:
+
+```Python
 print(UserPrefs.ReadPrefs())
 
->> {'player1Name': '', 'player2Name': '', 'theme': 'light'}
+>>> {'lang': 'en', 'theme': 'light', 'lastPath': ''}
 ```
-**Print certain pref:**
-```
-print(UserPrefs.ReadPrefs()["theme"])
 
->> light
+Because `ReadPrefs()` and `file` return a dictionary you can print a certain pref:
+
+```Python
+print(UserPrefs.file["theme"]) # Using file attribute
+
+>>> light
 ```
 
 ### Writing prefs:
-Also you can set prefs values, to do that you have to use `WritePrefs()`. This function needs two arguments: the pref name and the value:
+
+Also if the user wants to change the theme to dark or change the language you will need to write prefs.  
+To do that you need `WritePrefs()` function, which requires two parameters:
+
+-   pref (str): The pref to be modified if it exists or created if it doesn't.
+-   value (any): The value of the pref.
+
+For example:
+
+```Python
+print(UserPrefs.file)
+>>>  {'lang': 'en', 'theme': 'light', 'lastPath': ''}
+
+UserPrefs.WritePrefs("theme", "dark")
+
+print(UserPrefs.file)
+>>>  {'lang': 'en', 'theme': 'dark', 'lastPath': ''}
+
 ```
-print(UserPrefs.ReadPrefs())
->>  {'player1Name': '', 'player2Name': '', 'theme': 'light'}
 
-UserPrefs.WritePrefs("player1Name", "Patitotective")
-
-print(UserPrefs.ReadPrefs())
->>  {'player1Name': 'Patitotective', 'player2Name': '', 'theme': 'light'}
-
-```
 If pref doesn't exist it will be created:
+
+```Python
+print(UserPrefs.file)
+>>>  {'lang': 'en', 'theme': 'dark', 'lastPath': ''}
+
+UserPrefs.WritePrefs("lastFile", "audio.wav")
+
+print(UserPrefs.file)
+>>>  {'lang': 'en', 'theme': 'dark', 'lastPath': '', 'lastFile': 'audio.wav'}
 ```
-print(UserPrefs.ReadPrefs())
->>  {'player1Name': 'Patitotective', 'player2Name': '', 'theme': 'light'}
 
-UserPrefs.WritePrefs("player3Name", "Remonks")
+You will have noticed that if you run the code again you will get:
 
-print(UserPrefs.ReadPrefs())
->>  {'player1Name': 'Patitotective', 'player2Name': '', 'theme': 'light', 'player3Name': 'Remonks'}
+```Python
+>>> {'lang': 'en', 'theme': 'dark', 'lastPath': '', 'lastFile': 'audio.wav'}
 ```
 
+That's because the file stays there after the program ends.
+
+---
+
+If you want to see the whole example check [Example file](https://github.com/Patitotective/PREFS/blob/main/PREFS/example.py)
 For advanced information and to process huge data see [Advanced](https://github.com/Patitotective/PREFS/wiki/Advanced)
