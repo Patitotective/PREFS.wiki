@@ -44,7 +44,6 @@ keybindings=>
 	Ctrl+Q=closeApp
 	Ctrl+C=convertFile
 lastPath=
-
 ```  
 A total human readable file that supports cascade/tree in nested dictionaries. 
 
